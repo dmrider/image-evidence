@@ -1,0 +1,36 @@
+[project]
+name = "image-evidence"
+version = "0.0.1"
+description = "Read property photos and floor plan pictures as evidence: photo checks, an EXIF-free re-encode, and walls and room areas of plan pictures."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "Diego Tovar" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.0.0",
+    "shapely>=2.0",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.urls]
+Source = "https://github.com/dmrider/image-evidence"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/image_evidence"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

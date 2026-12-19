@@ -1,0 +1,3 @@
+# Test images are binary: never convert their line endings on checkout.
+*.png binary
+*.jpg binary
